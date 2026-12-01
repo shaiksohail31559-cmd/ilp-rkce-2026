@@ -1,26 +1,25 @@
-=====================================================================
-  ILP WORKSHOP · RK COLLEGE OF ENGINEERING · START HERE
-=====================================================================
+project-1
 
-1. Copy this "workshop" folder from the pen drive to your Desktop.
-2. Open VS Code > File > Open Folder > Desktop > workshop.
-3. Open  commands/00_READ_ME_FIRST.txt  and follow it.
+Name : Shaik Sohail 
 
-YOUR LAB FOLDER
-  python/        Python + Flask        (python final.py)
-  javascript/    Node.js + Express     (node final.js)
-  java/          Java + Spring Boot    (mvn -o spring-boot:run)
+Roll No : 24MC1A05H1
 
-PROJECTS (same in every language)
-  1_marks_analyzer   10 steps
-  2_login            10 steps
-  3_bank_account     10 steps  (steps 1-5 today, 6-10 tomorrow)
+Language : Java 
 
-HOW EVERY STEP WORKS
-  - Each step is ONE file:  step01_..., step02_..., up to step10_...
-  - Inside, find  👈 YOUR CODE HERE. The comment just above shows what to type.
-  - Change only that line. Save. Check. Refresh the browser.
-  - Grey box on the page = step not done.  Real content = done.  Red = error.
-  - The bar at the top shows how many steps you have finished.
+How to run :
 
-When you finish a project, push it to YOUR GitHub:  commands/07_push_my_project.txt
+1. Clone the Repository
+https://github.com/shaiksohail31559-cmd/ilp-rkce-2026
+
+2. Open the Project Folder
+cd ilp-rkce-2026
+
+3. Create a Virtual Environment
+java jdk
+jvm jdk
+
+4. Install Required Packages
+Maven install spring-boot 
+
+5. Run the Application
+mvn -o spring-boot:run
